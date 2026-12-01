@@ -33,10 +33,7 @@ Voir une vidéo de la première utilisation du formulaire [ici](./images_logos/c
 ![Screenshot_20230620-192455.png](images_logos/capture_d_ecrans/Screenshot_20230620-192455.png)
 
 #### 2. Préférences de l'utilisateur
-* Souhaitez vous modifier les paramétrages par défaut
-
-![Screenshot_20230620-192500.png](images_logos/capture_d_ecrans/Screenshot_20230620-192500.png)
-* Vous pouvez définir les questions qui apparaîtront ou non dans votre formulaire.
+Vous pouvez définir les questions qui apparaîtront ou non dans votre formulaire.
 Par exemple, vous ne relèverez toujours que des points GPS, les questions relatives aux lignes et aux polygones vous sont inutiles.
 Ces préférences peuvent être modifiées à chaque démarrage de formulaire.
 
