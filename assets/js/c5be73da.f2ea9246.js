@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkodksinp_website=self.webpackChunkodksinp_website||[]).push([[3945],{97151:e=>{e.exports=JSON.parse('{"label":"SINP","permalink":"/docs/tags/sinp","allTagsPath":"/docs/tags","count":1,"items":[{"id":"ODK-SINP/appel_a_projet_sinp","title":"L\'appel \xe0 Projet de L\'INPN","description":"","permalink":"/docs/ODK-SINP/appel_a_projet_sinp"}]}')}}]);
