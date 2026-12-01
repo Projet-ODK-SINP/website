@@ -116,7 +116,9 @@ Le fichier xlsform présenté plus bas propose cette fonctionnalité.
 
 ##### Méthode de pointage sur grille cliquable
 -> Selectionnez la maille dans laquelle vous place le GPS
+
 ![choix_maille](../fichiers/suivis_mailles_bota/ecrans/sel_maille.png)
+
 
 ![choix_maille](../fichiers/suivis_mailles_bota/ecrans/choix_maille.png)
 
@@ -150,7 +152,7 @@ Le fichier xlsform présenté plus bas propose cette fonctionnalité.
 ## Fonctionnalités de XLSForm mises en œuvre
 ### Discussion en ligne sur le forum d'ODK
 
-Une demande de fonctionnalité relative à l'affichage simplifié des mailles déjà visitées
+Une demande de fonctionnalité relative à l'affichage simplifié 	des mailles déjà visitées
 
 https://forum.getodk.org/t/display-existing-previously-selected-geometries-in-a-select-question-with-map-appearence/58748
 
