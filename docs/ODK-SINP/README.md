@@ -2,13 +2,10 @@
 
 Travail réalisé dans le cadre de l'[Appel à projet 2021 pour l'amélioration du SINP](https://sinp.naturefrance.fr/appels-a-projet-2021-pour-lamelioration-du-sinp/) lancé par l'UMS Patrinat le 26 avril 2021.
 
-<br>
-
 ![SINP](./images_logos/SINP-2020-RVB-fond-blanc.jpg)
 
 _________
 
-<br>
 
 # Objectifs
 La mise en conformité des données naturalistes au standard « Occurrences de Taxon » v 2.0 est chronophage et nécessite des compétences techniques de gestion de données. Cela représente un frein à la mutualisation des données et donc à leur intégration dans le SINP.
@@ -35,8 +32,6 @@ Il pourra servir de démonstrateur aux structures porteuses du SINP (pôles thé
 2. créer un formulaire ex-nihilo sur la base du standard
 **C'est le choix que nous avons fait et qui est présenté ici**
 
-</br>
-
 # Développement d'un formulaire ex-nihilo
 Le standard présenté [ici](https://standards-sinp.mnhn.fr/wp-content/uploads/sites/16/versionhtml/occtax_v2/index.htm) a été transposé dans un [fichier excel de questions](./occtaxODK.xlsx). Les nomenclatures ont été transposées en csv [ici](./standart/nomenclatures_sinp.csv) . Elle sont la base de la feuille "_choices_" de notre formulaire.
 
@@ -49,12 +44,10 @@ Les requêtes SQL permettant de générer, à partir de TAXREF v16, les référe
 
 # Mise en place d'un serveur ODK Central
 Il est accessible à l'adresse suivante : 
-</br>
-https://aap-odk-sinp.cen-nouvelle-aquitaine.dev
-</br>
+
+[https://aap-odk-sinp.cen-nouvelle-aquitaine.dev](https://aap-odk-sinp.cen-nouvelle-aquitaine.dev)
 
 Un utilisateur mobile _naturaliste_ a été créé, le QRCode à flasher avec ODK Collect pour tester le formulaire sur son téléphone est celui ci-dessous :
-</br>
 
 ![QrCode](./images_logos/QRCode_naturaliste.png)
 
@@ -64,7 +57,7 @@ Un utilisateur mobile _naturaliste_ a été créé, le QRCode à flasher avec OD
 Voir [ici](./recuperation_des_donnees_api_et_etl.md)
 ## Dans PostgreSQL à l'aide de fonction pl-python
 Voir [ici](./recuperation_des_donnees_dans_postgresql.md)
-</br>
+
 ![odk_postgreql](./images_logos/ODK_PostgreSQL.png)
 
 # D'autres formulaires…
