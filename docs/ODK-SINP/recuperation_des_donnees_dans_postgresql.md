@@ -2,9 +2,9 @@
 
 Utilisation de [pl-pyODK](https://github.com/mathieubossaert/pl-pyodk) : https://github.com/mathieubossaert/pl-pyodk/blob/main/README_FR.md
 
-> **Note**<br>
-> Un utilisateur spécifique a été créé sur le serveur de démonstration.<br>
-> Il n'a aucun privilège sur le serveur ODK Central et est simplement "lecteur de données" sur le projet qui contient le formulaire.<br>
+> **Note**
+> Un utilisateur spécifique a été créé sur le serveur de démonstration.
+> Il n'a aucun privilège sur le serveur ODK Central et est simplement "lecteur de données" sur le projet qui contient le formulaire.
 > Il vous pemrettra de récupérer toutes les données saisies avec ce formulaire, en suivant les instructions ci-dessous.
 
 ## Edition du fichier de configuration de pyODK
@@ -28,20 +28,20 @@ SELECT plpyodk.odk_central_to_pg(
 ```
 Cela va automatiquement :
 
- * demander à Central les soumissions du formulaire correspondant au filtre (si filtre)
- * obtenir les données
- * créer les tables correspondant aux soumissions et au "repeat group" dans le schéma "odk_data" de ma base de données. Un attribut texte par question du formulaire pour stocker ces données 
-   * odk_central.occ_tax_odk_submissions_data
-   * odk_central.occ_tax_odk_emplacements_data
-   * odk_central.occ_tax_odk_observations_data
- * le dernier paramètre liste la question à ignorer dans la récusrion de l'exploration json (colonnes geowidgets)
- * alimenter ces tables avec les données récupérées
+* demander à Central les soumissions du formulaire correspondant au filtre (si filtre)
+* obtenir les données
+* créer les tables correspondant aux soumissions et au "repeat group" dans le schéma "odk_data" de ma base de données. Un attribut texte par question du formulaire pour stocker ces données 
+	* odk_central.occ_tax_odk_submissions_data
+	* odk_central.occ_tax_odk_emplacements_data
+	* odk_central.occ_tax_odk_observations_data
+* le dernier paramètre liste la question à ignorer dans la récusrion de l'exploration json (colonnes geowidgets)
+* alimenter ces tables avec les données récupérées
 
 Et au prochain appel :
 
- * Vérifier la présence de nouvelles questions dans le formulaire
- * les créer dans les tables le cas échéant si nécessaire
- * insérer les nouvelles données (seulement celles non encore présente)
+* Vérifier la présence de nouvelles questions dans le formulaire
+* les créer dans les tables le cas échéant si nécessaire
+* insérer les nouvelles données (seulement celles non encore présente)
 
 ```sql
 CREATE TABLE IF NOT EXISTS odk_central.occ_tax_odk_submissions_data
