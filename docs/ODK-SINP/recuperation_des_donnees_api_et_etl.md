@@ -30,7 +30,6 @@ _system/reviewState ne 'approved'`,
                            .pipe(unzipper.Extract({path: rootpath + dirname + '/' + filename}));  
                    }); 
 
-
 ```
 ### 2/ Mise en place du cron pour réaliser cette opération toutes les heures  
 
@@ -40,16 +39,12 @@ _system/reviewState ne 'approved'`,
 -----
 ### 3/ Lancement du workflow FME pour intégrer les observations dans Kollect 
 
-<br>
 
 Ce workflow permet de : 
 
 * Lire les différents .csv précédemment créés via l’API et insérer les données associées dans les différentes tables de la base de données de Kollect 
-
 * Récupérer les photos attachées aux observations et les redimensionner au format web (on utilise le transformer FME “FeatureReader” et “RasterResampler” puis “FeatureWriter”) 
-
 * Passer l’état de la soumission à “Approuvée” dans ODK Central quand toutes les observations d’un formulaire ont été intégré
-
 
 ### 4/ Lancement du workflow FME pour intégrer les photos redimensionnées sur le serveur de Kollect 
 
@@ -57,11 +52,7 @@ Ce workflow permet de :
 
 * Envoyer les photos redimensionnées précédemment vers le serveur de Kollect en SFTP 
 
-<br>
-
 ----
-
-<br>
 
 L’utilisation de FME Flow (anciennement FME Server) permet de : 
 
