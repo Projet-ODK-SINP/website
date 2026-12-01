@@ -38,10 +38,10 @@ Il pourra servir de démonstrateur aux structures porteuses du SINP (pôles thé
 </br>
 
 # Développement d'un formulaire ex-nihilo
-Le standard présenté [ici](https://standards-sinp.mnhn.fr/wp-content/uploads/sites/16/versionhtml/occtax_v2/index.htm) a été transposé dans un [fichier excel de questions](https://github.com/Projet-ODK-SINP/standart/blob/main/occtaxODK.xlsx). Les nomenclatures ont été transposées en csv [ici](https://github.com/Projet-ODK-SINP/standart/blob/main/nomenclatures_sinp.csv) . Elle sont la base de la feuille "_choices_" de notre formulaire.
+Le standard présenté [ici](https://standards-sinp.mnhn.fr/wp-content/uploads/sites/16/versionhtml/occtax_v2/index.htm) a été transposé dans un [fichier excel de questions](./occtaxODK.xlsx). Les nomenclatures ont été transposées en csv [ici](./standart/nomenclatures_sinp.csv) . Elle sont la base de la feuille "_choices_" de notre formulaire.
 
 ## Le formulaire OccTaxODK
-Disponible [ici](https://github.com/Projet-ODK-SINP/ODKform/blob/main/OccTaxODK.xlsx) il peut être édité avec Excel ou LibreOffice. Il est documenté (colonnes _SINP_concept_principal_, _SINP_attribut_	et _SINP_description_).
+Disponible [ici](./OccTaxODK.xlsx) il peut être édité avec Excel ou LibreOffice. Il est documenté (colonnes _SINP_concept_principal_, _SINP_attribut_	et _SINP_description_).
 
 Un tutoriel pour sa prise en main est disponible [ici](./manuel_utilisation.md).
 
@@ -64,7 +64,7 @@ Un utilisateur mobile _naturaliste_ a été créé, le QRCode à flasher avec OD
 ## A l'aide de FME ou d'un ETL
 Voir [ici](./recuperation_des_donnees_api_et_etl.md)
 ## Dans PostgreSQL à l'aide de fonction pl-python
-Voir [ici](recuperation_des_donnees_dans_postgresql.md)
+Voir [ici](./recuperation_des_donnees_dans_postgresql.md)
 <br>
 ![odk_postgreql](./images_logos/ODK_PostgreSQL.png)
 
