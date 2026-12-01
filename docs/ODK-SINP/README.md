@@ -50,12 +50,11 @@ Les requêtes SQL permettant de générer, à partir de TAXREF v16, les référe
 # Mise en place d'un serveur ODK Central
 Il est accessible à l'adresse suivante : 
 </br>
-
 https://aap-odk-sinp.cen-nouvelle-aquitaine.dev
 </br>
 
 Un utilisateur mobile _naturaliste_ a été créé, le QRCode à flasher avec ODK Collect pour tester le formulaire sur son téléphone est celui ci-dessous :
-<br>
+</br>
 
 ![QrCode](./images_logos/QRCode_naturaliste.png)
 
@@ -65,7 +64,7 @@ Un utilisateur mobile _naturaliste_ a été créé, le QRCode à flasher avec OD
 Voir [ici](./recuperation_des_donnees_api_et_etl.md)
 ## Dans PostgreSQL à l'aide de fonction pl-python
 Voir [ici](./recuperation_des_donnees_dans_postgresql.md)
-<br>
+</br>
 ![odk_postgreql](./images_logos/ODK_PostgreSQL.png)
 
 # D'autres formulaires…
