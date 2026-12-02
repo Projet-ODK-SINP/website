@@ -9,7 +9,7 @@ La mise en conformité des données naturalistes au standard « Occurrences de T
 Les observations sont de plus en plus collectées sur le terrain via les smartphones des naturalistes et diverses applications « propriétaires » et non génériques.
 
 [ODK](https://www.getodk.org) est une suite de logiciels libres qui permet la collecte de données sur le terrain, dans des environnements contraints (faible couverture réseau, matériel standard). De nombreux acteurs du SINP et Parcs Nationaux l’utilisent pour leurs besoins de saisie mobile de données opportunistes ou pour la mise en œuvre de protocoles particuliers.
-![ODK](https://getodk.org/assets/svg/logo.svg)
+![ODK](./images_logos/ODK.png)
 
 Les CEN d’Occitanie et de Nouvelle-Aquitaine utilisent la solution depuis 2015 et ont développé de nombreux formulaires pour différents publics. L’adoption de cet outil par les naturalistes des deux structures est unanime : 
 * gain de temps (pas de double saisie, formulaire optimisé), 
