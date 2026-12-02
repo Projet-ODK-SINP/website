@@ -1,11 +1,8 @@
-# ODKform
-
+# OccTaxODK
 Travail réalisé dans le cadre de l'[Appel à projet 2021 pour l'amélioration du SINP](https://sinp.naturefrance.fr/appels-a-projet-2021-pour-lamelioration-du-sinp/) lancé par l'UMS Patrinat le 26 avril 2021.
 
 ![SINP](./images_logos/SINP-2020-RVB-fond-blanc.jpg)
-
 _________
-
 
 # Objectifs
 La mise en conformité des données naturalistes au standard « Occurrences de Taxon » v 2.0 est chronophage et nécessite des compétences techniques de gestion de données. Cela représente un frein à la mutualisation des données et donc à leur intégration dans le SINP.
@@ -37,8 +34,10 @@ Le standard présenté [ici](https://standards-sinp.mnhn.fr/wp-content/uploads/s
 
 ## Le formulaire OccTaxODK
 Disponible [ici](./OccTaxODK.xlsx) il peut être édité avec Excel ou LibreOffice. Il est documenté (colonnes _SINP_concept_principal_, _SINP_attribut_	et _SINP_description_).
+-> [télécharger le formaulire](./OccTaxODK.xlsx)
 
 Un tutoriel pour sa prise en main est disponible [ici](./manuel_utilisation.md).
+-> [Voir le tutoriel](./manuel_utilisation.md)
 
 Les requêtes SQL permettant de générer, à partir de TAXREF v16, les référentiels qui sont utilisés par le formulaire, sont proposées [ici](./sources/taxref/generation_taxref_odk.sql).
 
@@ -53,9 +52,9 @@ Un utilisateur mobile _naturaliste_ a été créé, le QRCode à flasher avec OD
 
 
 # Intégration des données recueillies à un SI
-## A l'aide de FME ou d'un ETL
+### [A l'aide de FME ou d'un ETL](./recuperation_des_donnees_api_et_etl.md)
 Voir [ici](./recuperation_des_donnees_api_et_etl.md)
-## Dans PostgreSQL à l'aide de fonction pl-python
+### [Dans PostgreSQL à l'aide de fonction pl-python](./recuperation_des_donnees_dans_postgresql.md)
 Voir [ici](./recuperation_des_donnees_dans_postgresql.md)
 
 ![odk_postgreql](./images_logos/ODK_PostgreSQL.png)

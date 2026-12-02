@@ -1,4 +1,4 @@
-# Récupération des données collectées dans des fichiers .csv pour intégration dans une base de données PostgreSQL/PostGIS via l'ETL FME (exemple pour Kollect)
+# Récupération des données collectées avec l'ETL FME (exemple pour Kollect)
 
 Utilisation de l' [API ODK Central](https://odkcentral.docs.apiary.io) et de l'ETL FME Form/Flow
 
